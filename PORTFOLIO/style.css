@@ -1,0 +1,29 @@
+*{
+    margin: 0;
+    padding: o;
+    box-sizing: border-box;
+}
+
+
+.about-container{
+    background-color: #0f172b;
+    color: #e2dddd;
+}
+.about-container .aboutme-headings{
+    text-align: center;
+    margin-bottom: 20px;
+
+}
+
+.about-container .aboutme-cards{
+    display: flex;
+    gap: 20px;
+    padding: 40px;
+
+}
+
+.about-container .aboutme-cards .card{
+     padding: 20px;
+      border-radius: 10px; 
+      /* box-shadow: 0 2px 4px ÷ */
+}
